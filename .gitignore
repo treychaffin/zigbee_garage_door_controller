@@ -1,0 +1,24 @@
+# Build output
+build/
+
+# ESP-IDF generated files
+sdkconfig.old
+
+# Managed components (downloaded dependencies)
+managed_components/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
