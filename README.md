@@ -13,7 +13,8 @@ A Zigbee-enabled garage door controller for Home Assistant, built on the ESP32-C
 - **Zigbee Home Automation (ZHA)** compatible - works directly with Home Assistant
 - **Relay control** - Emulates wall-mounted push button to open/close door
 - **Door position sensing** - Reports open and closed states via limit switches
-- **Safety beam monitoring** - Detects obstruction in the door path
+- ~~**Safety beam monitoring** - Detects obstruction in the door path~~
+  - see [issue](https://github.com/treychaffin/zigbee_garage_door_controller/issues/1)
 - **Latching relay** - Maintains state without continuous power
 
 ## Hardware
